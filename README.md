@@ -8,7 +8,7 @@ API feita em nodeJs, express e Mysql de um sistema de CRUD de usuários.
 Projeto para fins didáticos. 
 
 
-# Tecnologias / Ferramentas 
+## Tecnologias / Ferramentas 
 
 - Express
 - Mysql2 
